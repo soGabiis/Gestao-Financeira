@@ -103,6 +103,20 @@ python app.py
 
 6. Acesse no navegador: `http://localhost:5000`
 
+## 🎬 Tutorial em vídeo
+
+Assista ao vídeo demonstrativo mostrando como baixar, instalar e utilizar o aplicativo:
+
+👉 [Assistir no YouTube](https://www.youtube.com/watch?v=zhRK0Fvqg5w)
+
+No vídeo você vai ver:
+
+- Como baixar o projeto do GitHub
+- Como instalar as dependências e executar localmente
+- Cadastro de ganhos e gastos
+- Gráficos de saldo, alertas e dicas
+- Página de investimentos com cotação atualizada
+
 ## 📁 Estrutura do projeto
 
 ```
