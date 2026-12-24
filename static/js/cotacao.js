@@ -1,4 +1,4 @@
-const API_KEY = '7X59MZVIQDZODHJ7';
+const API_KEY = 'YOUR_API_KEY';
 const API_URL = 'https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=';
 
 export async function buscarCotacao(ticker, spinnerElement, resultadoElement) {
