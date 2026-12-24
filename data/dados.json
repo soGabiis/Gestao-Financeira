@@ -2,8 +2,8 @@
     "gastos": [],
     "investimentos": [],
     "fixos": {
-        "ganhos": 3500.0,
-        "gastos": 1200.0
+        "ganhos": 0.0,
+        "gastos": 0.0
     },
     "ganhos": []
 }
